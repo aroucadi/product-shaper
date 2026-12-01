@@ -2,25 +2,47 @@
 
 # 📐 product-shaper
 
-<h4>Autonomous product architecture and scope-shaping for AI agents</h4>
+<p><strong>Autonomous product architecture, Shape Up appetites, and product risk shaping for AI agents</strong></p>
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Python: 3.9+](https://img.shields.io/badge/Python-3.9%20%7C%203.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://www.python.org/)
-[![Standard: Open Agent Skills](https://img.shields.io/badge/Standard-Open%20Agent%20Skills-brightgreen.svg)](SKILL.md)
-[![Dependencies: Zero](https://img.shields.io/badge/Dependencies-Python%20Stdlib%20Only-green.svg)](scripts/audit_pitch_scope.py)
-[![Harnesses: Universal](https://img.shields.io/badge/Harnesses-Antigravity%20%7C%20Claude%20%7C%20Gemini%20%7C%20Cursor%20%7C%20Windsurf%20%7C%20Codex-purple.svg)](#-quickstart-60-second-install)
-[![CI](https://img.shields.io/badge/CI-Passing-success.svg)](.github/workflows/ci.yml)
-[![Quality: 100/100](https://img.shields.io/badge/SkillEvaluator-100%2F100%20Grade%20A-76B900.svg)](#-validation--quality-gates)
+<p>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT" /></a>
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.9+-blue.svg" alt="Python 3.9+" /></a>
+  <a href="SKILL.md"><img src="https://img.shields.io/badge/Standard-Open%20Agent%20Skills-brightgreen.svg" alt="Standard: Open Agent Skills" /></a>
+  <a href=".github/workflows/ci.yml"><img src="https://img.shields.io/badge/CI-Passing-success.svg" alt="CI Status" /></a>
+  <a href="#-validation--quality-gates"><img src="https://img.shields.io/badge/SkillEvaluator-100%2F100%20Grade%20A-76B900.svg" alt="SkillEvaluator: 100/100" /></a>
+</p>
+
+<p>
+  <a href="#-visual-demonstration">Demo</a> &middot;
+  <a href="#-quickstart-60-second-install">Quickstart</a> &middot;
+  <a href="#-system-architecture">Architecture</a> &middot;
+  <a href="#-capabilities-at-a-glance">Capabilities</a> &middot;
+  <a href="#-trigger-to-output-matrix">Triggers</a> &middot;
+  <a href="#-standalone-cli-auditor">CLI Auditor</a> &middot;
+  <a href="CONTRIBUTING.md">Contributing</a>
+</p>
 
 </div>
 
-> ⚡ **Core Operating Axiom:** **Fixed Time, Variable Scope.** Stop asking *"How long will this take?"* Start asking *"How much time is this problem worth, and what is the sharpest shaped solution that fits inside that budget?"*
+---
 
-**`product-shaper`** eliminates Agile Feature Factory waste, bloated backlogs, and endless scope creep by shaping high-conviction, time-bounded **product bets** before a single line of production code is written.
+## 📺 Visual Demonstration
+
+<div align="center">
+  <img src="assets/demo.gif" alt="product-shaper terminal demonstration" width="850" />
+  <p><em>Real-time deterministic scope and product risk audit recorded via Charm vhs (<a href="assets/demo.tape">assets/demo.tape</a>).</em></p>
+</div>
 
 ---
 
-## Capabilities at a Glance
+> [!IMPORTANT]
+> **Fixed Time, Variable Scope.** Stop asking *"How long will this take?"* Start asking *"How much time is this problem worth, and what is the sharpest shaped solution that fits inside that budget?"*
+
+**`product-shaper`** eliminates Agile Feature Factory waste, bloated backlogs, and endless scope creep by shaping high-conviction, time-bounded **product bets** before a single line of production code is written. It integrates Ryan Singer's **Shape Up**, Marty Cagan's **4 Product Risks**, Teresa Torres's **Opportunity Solution Trees**, and **Strategic Moat** audits (DHM + 7 Powers) into a deterministic agent skill.
+
+---
+
+## ⚡ Capabilities at a Glance
 
 <table><tbody><tr valign="top">
 <td width="33%">
@@ -59,7 +81,61 @@ Detects missing appetites, unbounded wishlists, missing No-Gos, unpatched rabbit
 
 ---
 
-### ⚡ Harness Compatibility Matrix
+## 🏗️ System Architecture
+
+`product-shaper` operates as a 5-phase deterministic pipeline ensuring zero code is generated without problem validation, customer risk proof, bounded appetites, and unpatched rabbit holes eliminated:
+
+```mermaid
+flowchart TD
+    subgraph S1["1. Inputs & Workspace Context"]
+        Idea["Feature Request / PRD / Ticket"]
+        SpecDoc[".agents/product-pitch.md"]
+    end
+
+    subgraph S2["2. Pre-Flight Inspection"]
+        ScriptAuditor["scripts/audit_pitch_scope.py"]
+        Playbook["references/shaping-playbook.md"]
+        PitchTmpl["references/pitch-template.md"]
+    end
+
+    subgraph S3["3. Opportunity & Risk Triage"]
+        OST["OST Opportunity Mapping (Teresa Torres)"]
+        Risks["Marty Cagan 4-Risk Scorecard (1-5 Scoring)"]
+        Moat["Strategic Moat Filter (DHM / 7 Powers)"]
+    end
+
+    subgraph S4["4. Shape Up Bet Architecture"]
+        Appetite["Bounded Appetite (Small: 1-2w | Big: 4-6w)"]
+        Breadboard["Breadboarding: Place to Affordance to Destination"]
+        Boundaries["Rabbit Hole Patches & Explicit No-Gos"]
+        Circuit["Circuit Breaker (Auto-Kill Fixed Budget)"]
+    end
+
+    subgraph S5["5. Betting Table & Execution Gate"]
+        Gate["Deterministic Scope Audit (Exit Code 0)"]
+        BetTable["Betting Table Approval (Shape Up Contract)"]
+        Handoff["Walking Skeleton Specs (.specs/spec.md)"]
+    end
+
+    Idea --> ScriptAuditor
+    SpecDoc --> ScriptAuditor
+    Playbook -.-> S3
+    PitchTmpl -.-> S4
+    ScriptAuditor --> OST
+    OST --> Risks
+    Risks --> Moat
+    Moat --> Appetite
+    Appetite --> Breadboard
+    Breadboard --> Boundaries
+    Boundaries --> Circuit
+    Circuit --> Gate
+    Gate -->|Clean Scope| BetTable
+    BetTable --> Handoff
+```
+
+---
+
+## ⚡ Harness Compatibility Matrix
 
 🔑 **Zero External Dependencies** · 🤖 **Universal Agent Load Contract**
 
@@ -78,34 +154,36 @@ Detects missing appetites, unbounded wishlists, missing No-Gos, unpatched rabbit
 
 ## 🚀 Quickstart (60-Second Install)
 
-Install `product-shaper` into your agent environment with a single command (requires only `git` and Python 3.9+; zero `pip` packages):
+Install `product-shaper` into your agent environment with a single command (requires Python 3.9+ standard library; zero `pip` packages):
 
-### Google Antigravity
+### Primary Agent Harnesses
+
+#### Google Antigravity
 ```bash
 git clone --depth 1 https://github.com/agent-skills/product-shaper.git ~/.gemini/config/skills/product-shaper
 ```
 
-### Claude Code
+#### Claude Code
 ```bash
 git clone --depth 1 https://github.com/agent-skills/product-shaper.git ~/.claude/skills/product-shaper
 ```
 
-### Gemini CLI
+#### Gemini CLI
 ```bash
 git clone --depth 1 https://github.com/agent-skills/product-shaper.git ~/.gemini/skills/product-shaper
 ```
 
-### Cursor (Project Workspace)
+#### Cursor (Project Workspace)
 ```bash
 git clone --depth 1 https://github.com/agent-skills/product-shaper.git .cursor/skills/product-shaper
 ```
 
-### Windsurf (Project Workspace)
+#### Windsurf (Project Workspace)
 ```bash
 git clone --depth 1 https://github.com/agent-skills/product-shaper.git .windsurf/skills/product-shaper
 ```
 
-### OpenAI Codex CLI
+#### OpenAI Codex CLI
 ```bash
 git clone --depth 1 https://github.com/agent-skills/product-shaper.git .agents/skills/product-shaper
 ```
@@ -114,13 +192,27 @@ git clone --depth 1 https://github.com/agent-skills/product-shaper.git .agents/s
 <summary><strong>Universal Multi-Harness Symlink Setup</strong></summary>
 
 For developers running multiple coding agents simultaneously:
+
 ```bash
 git clone --depth 1 https://github.com/agent-skills/product-shaper.git ~/.agent-skills/product-shaper && \
   for d in ~/.gemini/config/skills ~/.claude/skills ~/.gemini/skills ~/.codex/skills; do \
     mkdir -p "$d" && ln -sfn ~/.agent-skills/product-shaper "$d/product-shaper"; \
   done
 ```
+
 </details>
+
+### 30-Second Usage Example
+
+Audit any product pitch, PRD, or workspace for scope creep and missing risk evidence:
+
+```bash
+# Audit a specific pitch or specification
+python3 scripts/audit_pitch_scope.py .agents/product-pitch.md --format table
+
+# Windows PowerShell:
+py scripts/audit_pitch_scope.py .agents/product-pitch.md --format table
+```
 
 ---
 
@@ -142,6 +234,7 @@ git clone --depth 1 https://github.com/agent-skills/product-shaper.git ~/.agent-
 ```bash
 # 1. Audit single pitch or specification
 python3 scripts/audit_pitch_scope.py .agents/product-pitch.md --format table
+
 # On Windows:
 py scripts/audit_pitch_scope.py .agents/product-pitch.md --format table
 
@@ -174,6 +267,7 @@ python3 scripts/audit_pitch_scope.py . --format json
 - **Unit Test Suite:** **5 of 5 tests passing** (`python3 -m unittest discover -s tests`)
 
 To run verification locally:
+
 ```bash
 # Run unit tests
 python3 -m unittest discover -s tests -v
@@ -194,29 +288,29 @@ skilleval tier1 .
 ```text
 product-shaper/
 ├── .github/
-│   ├── workflows/ci.yml       # Automated GitHub Actions test workflow
-│   ├── ISSUE_TEMPLATE/        # Structured bug report & feature request forms
+│   ├── workflows/ci.yml          # Automated GitHub Actions test workflow
+│   ├── ISSUE_TEMPLATE/           # Structured bug report & feature request forms
 │   └── pull_request_template.md
-├── SKILL.md                   # Core skill instructions (<500 lines, YAML frontmatter)
+├── SKILL.md                      # Core skill instructions (<500 lines, YAML frontmatter)
 ├── scripts/
-│   └── audit_pitch_scope.py   # Zero-dependency Python 3 stdlib pitch & scope auditor
+│   └── audit_pitch_scope.py      # Zero-dependency Python 3 stdlib pitch & scope auditor
 ├── tests/
 │   └── test_audit_pitch_scope.py # Deterministic unit test suite
 ├── references/
-│   ├── pitch-template.md      # 5-part Shape Up Pitch format & Betting Table schema
-│   └── shaping-playbook.md    # Cagan 4-Risk rubrics, OST tree, and DHM/7 Powers
+│   ├── pitch-template.md         # 5-part Shape Up Pitch format & Betting Table schema
+│   └── shaping-playbook.md       # Cagan 4-Risk rubrics, OST tree, and DHM/7 Powers
 ├── assets/
-│   ├── demo.gif               # Terminal demonstration asset
-│   └── demo.tape              # Reproducible Charm vhs terminal recording recipe
+│   ├── demo.gif                  # Terminal demonstration asset
+│   └── demo.tape                 # Reproducible Charm vhs terminal recording recipe
 ├── .agents/
-│   ├── product-pitch.md       # Sample shaped product bet contract
-│   └── skill-spec.md          # Repository specification contract & launch metadata
-├── CONTRIBUTING.md            # Contribution guidelines & Open Agent Skills Standard
-├── CODE_OF_CONDUCT.md         # Contributor Covenant Code of Conduct (v2.1)
-├── SECURITY.md                # Responsible vulnerability disclosure policy
-├── SUPPORT.md                 # Support channels, discussions, and troubleshooting
-├── LICENSE                    # Permissive MIT License
-└── README.md                  # Enterprise documentation & quickstart
+│   ├── product-pitch.md          # Sample shaped product bet contract
+│   └── skill-spec.md             # Repository specification contract & launch metadata
+├── CONTRIBUTING.md               # Contribution guidelines & Open Agent Skills Standard
+├── CODE_OF_CONDUCT.md            # Contributor Covenant Code of Conduct (v2.1)
+├── SECURITY.md                   # Responsible vulnerability disclosure policy
+├── SUPPORT.md                    # Support channels, discussions, and troubleshooting
+├── LICENSE                       # Permissive MIT License
+└── README.md                     # Enterprise documentation & quickstart
 ```
 
 ---
