@@ -40,7 +40,7 @@
 
   <!-- Top Metadata Row -->
   <g class="mono" font-size="12" letter-spacing="2.2">
-    <text x="80" y="52" class="dim">PRODUCT-SHAPER / MAIN / SHAPE UP BET SCOPING & CAGAN 4-RISK PRODUCT ARCHITECTURE</text>
+    <text x="80" y="52" class="dim">PRODUCT-SHAPER / MAIN / SHAPE UP BET SCOPING &amp; CAGAN 4-RISK PRODUCT ARCHITECTURE</text>
     <text x="1840" y="52" text-anchor="end" class="muted">github.com/aroucadi/product-shaper</text>
   </g>
   <line x1="80" y1="72" x2="1840" y2="72" stroke="#1d1f2b"/>
@@ -48,11 +48,13 @@
   <!-- Logo Mark Reticle -->
   <g transform="translate(80 172) scale(1.4)" filter="url(#glow)">
     
-  <circle cx="50" cy="50" r="42" fill="none" stroke="#0284c7" stroke-width="2.5"/>
-  <circle cx="50" cy="50" r="32" fill="none" stroke="#0284c7" stroke-width="1" stroke-dasharray="4 4"/>
-  <polygon points="50,18 56,44 50,40 44,44" fill="#0284c7"/>
-  <polygon points="50,82 56,56 50,60 44,56" fill="#38bdf8"/>
-  <circle cx="50" cy="50" r="5" fill="#f7f7fb"/>
+  <rect x="18" y="18" width="64" height="64" rx="4" fill="none" stroke="#0284c7" stroke-width="2.5"/>
+  <line x1="18" y1="38" x2="82" y2="38" stroke="#38bdf8" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <line x1="18" y1="58" x2="82" y2="58" stroke="#38bdf8" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <line x1="38" y1="18" x2="38" y2="82" stroke="#38bdf8" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <line x1="58" y1="18" x2="58" y2="82" stroke="#38bdf8" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <rect x="28" y="28" width="20" height="20" fill="#0284c7" opacity="0.4"/>
+  <rect x="48" y="48" width="24" height="24" fill="#38bdf8" opacity="0.6"/>
 
   </g>
 
@@ -67,7 +69,7 @@
   <!-- Feature Chips -->
   <g class="mono" font-size="14" font-weight="700" letter-spacing="2.4">
     <text x="290" y="336" class="white"><tspan fill="#0284c7">+ </tspan>SHAPE UP APPETITE</text>
-    <text x="680" y="336" class="white"><tspan fill="#0284c7">+ </tspan>BREADBOARDING [PLACE]->(AFF)</text>
+    <text x="680" y="336" class="white"><tspan fill="#0284c7">+ </tspan>BREADBOARDING [PLACE]-&gt;(AFF)</text>
     <text x="1070" y="336" class="white"><tspan fill="#0284c7">+ </tspan>CAGAN 4-RISK AUDIT</text>
     
   </g>
@@ -98,7 +100,7 @@
       <text x="24" y="60" class="muted">Fixed-time variable-scope betting (Small vs Big Batch)</text>
       <text x="600" y="40" class="accent-hot" font-weight="800">&gt;</text>
       <text x="624" y="40" class="white" font-weight="800" letter-spacing="1.5">BREADBOARDING</text>
-      <text x="624" y="60" class="muted">Defines [Place] -> (Affordance) -> [Destination] flows</text>
+      <text x="624" y="60" class="muted">Defines [Place] -&gt; (Affordance) -&gt; [Destination] flows</text>
       <text x="1200" y="40" class="accent-hot" font-weight="800">&gt;</text>
       <text x="1224" y="40" class="white" font-weight="800" letter-spacing="1.5">CAGAN 4-RISK PREFLIGHT</text>
       <text x="1224" y="60" class="muted">Value, Usability, Feasibility, Viability verification</text>
@@ -109,7 +111,7 @@
       <text x="624" y="96" class="white" font-weight="800" letter-spacing="1.5">CIRCUIT BREAKER</text>
       <text x="624" y="116" class="muted">Kills runaways when implementation exceeds appetite</text>
       <text x="1200" y="96" class="accent-hot" font-weight="800">&gt;</text>
-      <text x="1224" y="96" class="white" font-weight="800" letter-spacing="1.5">DHM & 7 POWERS MOAT</text>
+      <text x="1224" y="96" class="white" font-weight="800" letter-spacing="1.5">DHM &amp; 7 POWERS MOAT</text>
       <text x="1224" y="116" class="muted">Audits strategic defensibility and network effects</text>
     </g>
   </g>
