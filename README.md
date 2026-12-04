@@ -1,37 +1,29 @@
-<div align="center">
+![product-shaper banner](assets/banner-v2.svg)
 
-# 📐 product-shaper
+# product-shaper
 
-<p><strong>Autonomous product architecture, Shape Up appetites, and product risk shaping for AI agents</strong></p>
+> Autonomous product architecture and Shape Up bet scoping for AI agents and engineering teams. · **2 APPETITE TIERS** · 4 RISK PREFLIGHTS · **0 BACKLOG BLOAT** · SHAPE UP APPETITE · BREADBOARDING [PLACE]->(AFF).
 
-<p>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT" /></a>
-  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.9+-blue.svg" alt="Python 3.9+" /></a>
-  <a href="SKILL.md"><img src="https://img.shields.io/badge/Standard-Open%20Agent%20Skills-brightgreen.svg" alt="Standard: Open Agent Skills" /></a>
-  <a href=".github/workflows/ci.yml"><img src="https://img.shields.io/badge/CI-Passing-success.svg" alt="CI Status" /></a>
-  <a href="#-validation--quality-gates"><img src="https://img.shields.io/badge/SkillEvaluator-100%2F100%20Grade%20A-76B900.svg" alt="SkillEvaluator: 100/100" /></a>
+Built by **[Alaa Eddine Roucadi](https://www.linkedin.com/in/aroucadi/)** — Enterprise Transformation & Agentic Delivery Systems.
+
+<p align="center">
+  <a href="https://github.com/aroucadi/product-shaper/actions">
+    <img src="https://img.shields.io/badge/CI-Passing-0284c7?style=flat-square" alt="CI" />
+  </a>
+  <a href="https://github.com/aroucadi/product-shaper/releases">
+    <img src="https://img.shields.io/badge/Release-v1.2.0-38bdf8?style=flat-square" alt="Release" />
+  </a>
+  <a href="./LICENSE">
+    <img src="https://img.shields.io/badge/License-MIT-f6b44b?style=flat-square" alt="License" />
+  </a>
+  <a href="https://github.com/aroucadi/product-shaper">
+    <img src="https://img.shields.io/badge/Harnesses-Antigravity%20%7C%20Claude%20%7C%20Codex-brightgreen?style=flat-square" alt="Harnesses" />
+  </a>
 </p>
-
-<p>
-  <a href="#-visual-demonstration">Demo</a> &middot;
-  <a href="#-quickstart-60-second-install">Quickstart</a> &middot;
-  <a href="#-system-architecture">Architecture</a> &middot;
-  <a href="#-capabilities-at-a-glance">Capabilities</a> &middot;
-  <a href="#-trigger-to-output-matrix">Triggers</a> &middot;
-  <a href="#-standalone-cli-auditor">CLI Auditor</a> &middot;
-  <a href="CONTRIBUTING.md">Contributing</a>
-</p>
-
-</div>
 
 ---
 
 ## 📺 Visual Demonstration
-
-<div align="center">
-  <img src="assets/demo.gif" alt="product-shaper terminal demonstration" width="850" />
-  <p><em>Real-time deterministic scope and product risk audit recorded via Charm vhs (<a href="assets/demo.tape">assets/demo.tape</a>).</em></p>
-</div>
 
 ---
 
